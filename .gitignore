@@ -1,0 +1,13 @@
+# Python virtual environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS and editor metadata
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime generated Excel reports (re-generated via validator.py --export-xlsx)
+output/*.xlsx

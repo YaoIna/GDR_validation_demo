@@ -1,0 +1,2077 @@
+{
+  "tables": {
+    "raw_reporting_block": {
+      "pk_cols": [
+        "reporting_bank_ai_code",
+        "reporting_position_date"
+      ],
+      "columns": [
+        {
+          "field_no": 1,
+          "category": "Reporting block",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_reporting_block",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 2,
+          "category": "Reporting block",
+          "field_name": "Internal business unit",
+          "table_name": "raw_reporting_block",
+          "column_name": "internal_business_unit",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 3,
+          "category": "Reporting block",
+          "field_name": "LEI of the reporting bank",
+          "table_name": "raw_reporting_block",
+          "column_name": "lei_of_the_reporting_bank",
+          "technical_data_type": "String",
+          "length_format": "20",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 4,
+          "category": "Reporting block",
+          "field_name": "Reporting position date",
+          "table_name": "raw_reporting_block",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 5,
+          "category": "Reporting block",
+          "field_name": "No. of ending outstanding loans (Non-individuals)",
+          "table_name": "raw_reporting_block",
+          "column_name": "no_of_ending_outstanding_loans_non_individuals",
+          "technical_data_type": "Integers",
+          "length_format": "X",
+          "business_data_type": "Numeric"
+        },
+        {
+          "field_no": 6,
+          "category": "Reporting block",
+          "field_name": "Amount of ending gross outstanding (Non-individuals)",
+          "table_name": "raw_reporting_block",
+          "column_name": "amount_of_ending_gross_outstanding_non_individuals",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 7,
+          "category": "Reporting block",
+          "field_name": "Change in the SME definition",
+          "table_name": "raw_reporting_block",
+          "column_name": "change_in_the_sme_definition",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 8,
+          "category": "Reporting block",
+          "field_name": "SME definition",
+          "table_name": "raw_reporting_block",
+          "column_name": "sme_definition",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 9,
+          "category": "Reporting block",
+          "field_name": "Number of SME customers",
+          "table_name": "raw_reporting_block",
+          "column_name": "number_of_sme_customers",
+          "technical_data_type": "Integers",
+          "length_format": "X",
+          "business_data_type": "Numeric"
+        },
+        {
+          "field_no": 10,
+          "category": "Reporting block",
+          "field_name": "Total facility limit granted to SMEs (HKD equivalent)",
+          "table_name": "raw_reporting_block",
+          "column_name": "total_facility_limit_granted_to_smes_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 11,
+          "category": "Reporting block",
+          "field_name": "Total amount of ending outstanding SME loans (HKD equivalent)",
+          "table_name": "raw_reporting_block",
+          "column_name": "total_amount_of_ending_outstanding_sme_loans_hkd_f11",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 12,
+          "category": "Reporting block",
+          "field_name": "Classified loan ratio for the SME portfolio",
+          "table_name": "raw_reporting_block",
+          "column_name": "classified_loan_ratio_for_the_sme_portfolio",
+          "technical_data_type": "Decimal",
+          "length_format": "X,4",
+          "business_data_type": "Percentage/Ratio Please input decimal (e.g. 0.0001), it will be shown as Percentage (e.g. 0.01%)"
+        },
+        {
+          "field_no": 13,
+          "category": "Reporting block",
+          "field_name": "Reasons for the decrease in the total facility limit granted to SMEs",
+          "table_name": "raw_reporting_block",
+          "column_name": "reasons_for_the_decrease_in_the_total_facility_l_f13",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual (to pick the reason(s) from the list + corresponding percentage (%))"
+        },
+        {
+          "field_no": 14,
+          "category": "Reporting block",
+          "field_name": "Number of new SME loans approved",
+          "table_name": "raw_reporting_block",
+          "column_name": "number_of_new_sme_loans_approved",
+          "technical_data_type": "Integers",
+          "length_format": "X",
+          "business_data_type": "Numeric"
+        },
+        {
+          "field_no": 15,
+          "category": "Reporting block",
+          "field_name": "Amount of new SME loans approved (HKD equivalent)",
+          "table_name": "raw_reporting_block",
+          "column_name": "amount_of_new_sme_loans_approved_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 16,
+          "category": "Reporting block",
+          "field_name": "Classified loan ratio for Mainland-related lending to Mainland state-owned entities",
+          "table_name": "raw_reporting_block",
+          "column_name": "classified_loan_ratio_for_mainland_related_lendi_f16",
+          "technical_data_type": "Decimal",
+          "length_format": "X,4",
+          "business_data_type": "Percentage/Ratio Please input decimal (e.g. 0.0001), it will be shown as Percentage (e.g. 0.01%)"
+        },
+        {
+          "field_no": 17,
+          "category": "Reporting block",
+          "field_name": "Classified loan ratio for Mainland-related lending to Mainland private entities",
+          "table_name": "raw_reporting_block",
+          "column_name": "classified_loan_ratio_for_mainland_related_lendi_f17",
+          "technical_data_type": "Decimal",
+          "length_format": "X,4",
+          "business_data_type": "Percentage/Ratio Please input decimal (e.g. 0.0001), it will be shown as Percentage (e.g. 0.01%)"
+        },
+        {
+          "field_no": 18,
+          "category": "Reporting block",
+          "field_name": "Classified loan ratio for Mainland-related lending to non-Mainland entities",
+          "table_name": "raw_reporting_block",
+          "column_name": "classified_loan_ratio_for_mainland_related_lendi_f18",
+          "technical_data_type": "Decimal",
+          "length_format": "X,4",
+          "business_data_type": "Percentage/Ratio Please input decimal (e.g. 0.0001), it will be shown as Percentage (e.g. 0.01%)"
+        },
+        {
+          "field_no": 19,
+          "category": "Reporting block",
+          "field_name": "Number of new loans approved (Non-individuals)",
+          "table_name": "raw_reporting_block",
+          "column_name": "number_of_new_loans_approved_non_individuals",
+          "technical_data_type": "Integers",
+          "length_format": "X",
+          "business_data_type": "Numeric"
+        },
+        {
+          "field_no": 20,
+          "category": "Reporting block",
+          "field_name": "Number of new loans drawn (Non-individuals)",
+          "table_name": "raw_reporting_block",
+          "column_name": "number_of_new_loans_drawn_non_individuals",
+          "technical_data_type": "Integers",
+          "length_format": "X",
+          "business_data_type": "Numeric"
+        },
+        {
+          "field_no": 21,
+          "category": "Reporting block",
+          "field_name": "Amount of new loans approved (Non-individuals)",
+          "table_name": "raw_reporting_block",
+          "column_name": "amount_of_new_loans_approved_non_individuals",
+          "technical_data_type": "Integers (amount in HKD)",
+          "length_format": "X",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 22,
+          "category": "Reporting block",
+          "field_name": "Amount of new loans drawn (Non-individuals)",
+          "table_name": "raw_reporting_block",
+          "column_name": "amount_of_new_loans_drawn_non_individuals",
+          "technical_data_type": "Integers (amount in HKD)",
+          "length_format": "X",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 23,
+          "category": "Reporting block",
+          "field_name": "CDI-facilitated data sources",
+          "table_name": "raw_reporting_block",
+          "column_name": "cdi_facilitated_data_sources",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 24,
+          "category": "Reporting block",
+          "field_name": "Banking processes supported by CDI data",
+          "table_name": "raw_reporting_block",
+          "column_name": "banking_processes_supported_by_cdi_data",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 25,
+          "category": "Reporting block",
+          "field_name": "IADS-facilitated indicator",
+          "table_name": "raw_reporting_block",
+          "column_name": "iads_facilitated_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to annex: Flag)"
+        }
+      ]
+    },
+    "raw_consolidated_mega_corporate": {
+      "pk_cols": [
+        "name_of_mega_corporate_customers"
+      ],
+      "columns": [
+        {
+          "field_no": 26,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 27,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Reporting position date",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 28,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Name of mega corporate customers",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "name_of_mega_corporate_customers",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Ultimate parent - Name (Mega corporates))"
+        },
+        {
+          "field_no": 29,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Loans and advances excluding trade finance",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "loans_and_advances_excluding_trade_finance",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 30,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Trade finance",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "trade_finance",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 31,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Negotiable debt instruments",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "negotiable_debt_instruments",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 32,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Other on-balance sheet exposures (other than loans and negotiable debt instruments)",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "other_on_balance_sheet_exposures_other_than_loan_f32",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 33,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Contingent liabilities",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "contingent_liabilities",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 34,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Irrevocable undrawn commitments",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "irrevocable_undrawn_commitments",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 35,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Foreign exchange and derivatives contracts",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "foreign_exchange_and_derivatives_contracts",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 36,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Facility limit",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "facility_limit",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 37,
+          "category": "Consolidated Reporting - Mega corporate",
+          "field_name": "Lowest HKMA loan classification",
+          "table_name": "raw_consolidated_mega_corporate",
+          "column_name": "lowest_hkma_loan_classification",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: HKMA loan classification)"
+        }
+      ]
+    },
+    "raw_consolidated_economic_sector": {
+      "pk_cols": [
+        "economic_sector_consolidated"
+      ],
+      "columns": [
+        {
+          "field_no": 38,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 39,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Reporting position date",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 40,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Economic sector (consolidated)",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "economic_sector_consolidated",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Economic sector)"
+        },
+        {
+          "field_no": 41,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Total outstanding loan amount for each economic sector(s)",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "total_outstanding_loan_amount_for_each_economic__f41",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 42,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Specific provisions for economic sector(s)",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "specific_provisions_for_economic_sector_s",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 43,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Outstanding loan amount for each economic sector (Pass)",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "outstanding_loan_amount_for_each_economic_sector_pass",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 44,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Outstanding loan amount for each economic sector (Special Mention)",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "outstanding_loan_amount_for_each_economic_sector_f44",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 45,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Outstanding loan amount for each economic sector (Substandard)",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "outstanding_loan_amount_for_each_economic_sector_f45",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 46,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Outstanding loan amount for each economic sector (Doubtful)",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "outstanding_loan_amount_for_each_economic_sector_f46",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 47,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Outstanding loan amount for each economic sector (Loss)",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "outstanding_loan_amount_for_each_economic_sector_loss",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 48,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Total value of security for each economic sector",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "total_value_of_security_for_each_economic_sector",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 49,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Value of security (tangible assets) for each economic sector",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "value_of_security_tangible_assets_for_each_econo_f49",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 50,
+          "category": "Consolidated Reporting - Economic Sector",
+          "field_name": "Value of security (guarantees) for each economic sector",
+          "table_name": "raw_consolidated_economic_sector",
+          "column_name": "value_of_security_guarantees_for_each_economic_sector",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        }
+      ]
+    },
+    "raw_static_loan": {
+      "pk_cols": [
+        "transaction_id"
+      ],
+      "columns": [
+        {
+          "field_no": 51,
+          "category": "Static Loan Information",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_static_loan",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 52,
+          "category": "Static Loan Information",
+          "field_name": "Reporting position date",
+          "table_name": "raw_static_loan",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 53,
+          "category": "Static Loan Information",
+          "field_name": "Booking entity",
+          "table_name": "raw_static_loan",
+          "column_name": "booking_entity",
+          "technical_data_type": "String",
+          "length_format": "11",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 54,
+          "category": "Static Loan Information",
+          "field_name": "Booking branch",
+          "table_name": "raw_static_loan",
+          "column_name": "booking_branch",
+          "technical_data_type": "Enum",
+          "length_format": "6",
+          "business_data_type": "Codelist (Refer to Annex: Country/jurisdiction)"
+        },
+        {
+          "field_no": 55,
+          "category": "Static Loan Information",
+          "field_name": "Transaction ID",
+          "table_name": "raw_static_loan",
+          "column_name": "transaction_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 56,
+          "category": "Static Loan Information",
+          "field_name": "Internal business unit",
+          "table_name": "raw_static_loan",
+          "column_name": "internal_business_unit",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 57,
+          "category": "Static Loan Information",
+          "field_name": "Draw down date/Loan origination date",
+          "table_name": "raw_static_loan",
+          "column_name": "draw_down_date_loan_origination_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 58,
+          "category": "Static Loan Information",
+          "field_name": "Loan approval date",
+          "table_name": "raw_static_loan",
+          "column_name": "loan_approval_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 59,
+          "category": "Static Loan Information",
+          "field_name": "Maturity date",
+          "table_name": "raw_static_loan",
+          "column_name": "maturity_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 60,
+          "category": "Static Loan Information",
+          "field_name": "Currency",
+          "table_name": "raw_static_loan",
+          "column_name": "currency",
+          "technical_data_type": "Enum",
+          "length_format": "3",
+          "business_data_type": "Codelist (Refer to Annex: Currency)"
+        },
+        {
+          "field_no": 61,
+          "category": "Static Loan Information",
+          "field_name": "Loan amount at origination (HKD equivalent)",
+          "table_name": "raw_static_loan",
+          "column_name": "loan_amount_at_origination_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 62,
+          "category": "Static Loan Information",
+          "field_name": "Loan amount approved (HKD equivalent)",
+          "table_name": "raw_static_loan",
+          "column_name": "loan_amount_approved_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 63,
+          "category": "Static Loan Information",
+          "field_name": "Loan amount at origination (Original denominated currency)",
+          "table_name": "raw_static_loan",
+          "column_name": "loan_amount_at_origination_original_denominated__f63",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 64,
+          "category": "Static Loan Information",
+          "field_name": "Type of facility",
+          "table_name": "raw_static_loan",
+          "column_name": "type_of_facility",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Type of facility)"
+        },
+        {
+          "field_no": 65,
+          "category": "Static Loan Information",
+          "field_name": "Tenor at origination",
+          "table_name": "raw_static_loan",
+          "column_name": "tenor_at_origination",
+          "technical_data_type": "Integers",
+          "length_format": "3",
+          "business_data_type": "Numeric"
+        },
+        {
+          "field_no": 66,
+          "category": "Static Loan Information",
+          "field_name": "Repayment type",
+          "table_name": "raw_static_loan",
+          "column_name": "repayment_type",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Repayment type)"
+        },
+        {
+          "field_no": 67,
+          "category": "Static Loan Information",
+          "field_name": "Payment frequency",
+          "table_name": "raw_static_loan",
+          "column_name": "payment_frequency",
+          "technical_data_type": "Enum",
+          "length_format": "6",
+          "business_data_type": "Category (Refer to Annex: Payment frequency)"
+        },
+        {
+          "field_no": 68,
+          "category": "Static Loan Information",
+          "field_name": "Loan use economic sector",
+          "table_name": "raw_static_loan",
+          "column_name": "loan_use_economic_sector",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Industry)"
+        },
+        {
+          "field_no": 69,
+          "category": "Static Loan Information",
+          "field_name": "Industry sub-type",
+          "table_name": "raw_static_loan",
+          "column_name": "industry_sub_type",
+          "technical_data_type": "Enum",
+          "length_format": "3",
+          "business_data_type": "Category (Refer to Annex: Industry sub-type)"
+        },
+        {
+          "field_no": 70,
+          "category": "Static Loan Information",
+          "field_name": "Recourse",
+          "table_name": "raw_static_loan",
+          "column_name": "recourse",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 71,
+          "category": "Static Loan Information",
+          "field_name": "Governing law",
+          "table_name": "raw_static_loan",
+          "column_name": "governing_law",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Codelist (Refer to Annex: Country/jurisdiction)"
+        },
+        {
+          "field_no": 72,
+          "category": "Static Loan Information",
+          "field_name": "Counterparty type of Mainland exposure",
+          "table_name": "raw_static_loan",
+          "column_name": "counterparty_type_of_mainland_exposure",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Counterparty type of Mainland exposure)"
+        },
+        {
+          "field_no": 73,
+          "category": "Static Loan Information",
+          "field_name": "Mainland exposure location",
+          "table_name": "raw_static_loan",
+          "column_name": "mainland_exposure_location",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Mainland exposure location)"
+        },
+        {
+          "field_no": 74,
+          "category": "Static Loan Information (CL)",
+          "field_name": "Loan limit at origination (HKD equivalent)",
+          "table_name": "raw_static_loan",
+          "column_name": "loan_limit_at_origination_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 75,
+          "category": "Static Loan Information (CL)",
+          "field_name": "Club/Syndicate indicator",
+          "table_name": "raw_static_loan",
+          "column_name": "club_syndicate_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 76,
+          "category": "Static Loan Information (CL)",
+          "field_name": "Loan purpose",
+          "table_name": "raw_static_loan",
+          "column_name": "loan_purpose",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Loan purpose)"
+        },
+        {
+          "field_no": 77,
+          "category": "Static Loan Information (CL)",
+          "field_name": "Loan use location",
+          "table_name": "raw_static_loan",
+          "column_name": "loan_use_location",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Codelist (Refer to Annex: Country/jurisdiction)"
+        },
+        {
+          "field_no": 78,
+          "category": "Static Loan Information (CL)",
+          "field_name": "SME Financing Guarantee indicator",
+          "table_name": "raw_static_loan",
+          "column_name": "sme_financing_guarantee_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 79,
+          "category": "Static Loan Information (CL)",
+          "field_name": "SME Financing Guaranteed percentage",
+          "table_name": "raw_static_loan",
+          "column_name": "sme_financing_guaranteed_percentage",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Percentage/Ratio_x000D_ Please input decimal (e.g. 0.75), it will be shown as Percentage (e.g. 75%)"
+        },
+        {
+          "field_no": 80,
+          "category": "Static Loan Information (CL)",
+          "field_name": "SME Loan Guarantee indicator",
+          "table_name": "raw_static_loan",
+          "column_name": "sme_loan_guarantee_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 81,
+          "category": "Static Loan Information (CL)",
+          "field_name": "SME Loan Guaranteed percentage",
+          "table_name": "raw_static_loan",
+          "column_name": "sme_loan_guaranteed_percentage",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Percentage/Ratio_x000D_ Please input decimal (e.g. 0.75), it will be shown as Percentage (e.g. 75%)"
+        },
+        {
+          "field_no": 82,
+          "category": "Static Loan Information",
+          "field_name": "LTV ratio at origination",
+          "table_name": "raw_static_loan",
+          "column_name": "ltv_ratio_at_origination",
+          "technical_data_type": "Decimal",
+          "length_format": "X,4",
+          "business_data_type": "Percentage/Ratio Please input decimal (e.g. 0.0001), it will be shown as Percentage (e.g. 0.01%)"
+        },
+        {
+          "field_no": 83,
+          "category": "Static Loan Information",
+          "field_name": "HKCRE Indicator",
+          "table_name": "raw_static_loan",
+          "column_name": "hkcre_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 84,
+          "category": "Static Loan Information",
+          "field_name": "Green and Sustainable Finance (GSF) Classification",
+          "table_name": "raw_static_loan",
+          "column_name": "green_and_sustainable_finance_gsf_classification",
+          "technical_data_type": "Enum",
+          "length_format": "3",
+          "business_data_type": "Category (Refer to Annex: GSF Classification)"
+        }
+      ]
+    },
+    "raw_dynamic_loan": {
+      "pk_cols": [
+        "transaction_id"
+      ],
+      "columns": [
+        {
+          "field_no": 85,
+          "category": "Dynamic Loan Information",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 86,
+          "category": "Dynamic Loan Information",
+          "field_name": "Reporting position date",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 87,
+          "category": "Dynamic Loan Information",
+          "field_name": "Transaction ID",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "transaction_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 88,
+          "category": "Dynamic Loan Information",
+          "field_name": "Loan status",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "loan_status",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Loan status)"
+        },
+        {
+          "field_no": 89,
+          "category": "Dynamic Loan Information",
+          "field_name": "Loan limit (HKD equivalent)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "loan_limit_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 90,
+          "category": "Dynamic Loan Information",
+          "field_name": "Loan limit (Original denominated currency)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "loan_limit_original_denominated_currency",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 91,
+          "category": "Dynamic Loan Information",
+          "field_name": "Beginning outstanding amount (HKD equivalent)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "beginning_outstanding_amount_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 92,
+          "category": "Dynamic Loan Information",
+          "field_name": "Closing outstanding amount (HKD equivalent)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "closing_outstanding_amount_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 93,
+          "category": "Dynamic Loan Information",
+          "field_name": "Closing outstanding amount (Original denominated currency)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "closing_outstanding_amount_original_denominated__f93",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 94,
+          "category": "Dynamic Loan Information",
+          "field_name": "Loan amount drawn",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "loan_amount_drawn",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 95,
+          "category": "Dynamic Loan Information",
+          "field_name": "Amount sold",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "amount_sold",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 96,
+          "category": "Dynamic Loan Information",
+          "field_name": "Amount written off",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "amount_written_off",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 97,
+          "category": "Dynamic Loan Information",
+          "field_name": "Rescheduled loan indicator",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "rescheduled_loan_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 98,
+          "category": "Dynamic Loan Information",
+          "field_name": "Mortgagee/creditor action taken",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "mortgagee_creditor_action_taken",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Mortgagee/creditor action taken)"
+        },
+        {
+          "field_no": 99,
+          "category": "Dynamic Loan Information",
+          "field_name": "Proceeds recovered from sale of repossessed collateral",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "proceeds_recovered_from_sale_of_repossessed_collateral",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 100,
+          "category": "Dynamic Loan Information",
+          "field_name": "Date of collateral sold after repossession",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "date_of_collateral_sold_after_repossession",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 101,
+          "category": "Dynamic Loan Information",
+          "field_name": "Interest arrears amount",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "interest_arrears_amount",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 102,
+          "category": "Dynamic Loan Information",
+          "field_name": "Principal arrears amount",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "principal_arrears_amount",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 103,
+          "category": "Dynamic Loan Information",
+          "field_name": "Number of days in arrears",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "number_of_days_in_arrears",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 104,
+          "category": "Dynamic Loan Information",
+          "field_name": "No longer accrue to P&L account indicator",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "no_longer_accrue_to_p_l_account_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 105,
+          "category": "Dynamic Loan Information",
+          "field_name": "Remaining tenor",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "remaining_tenor",
+          "technical_data_type": "Integers",
+          "length_format": "3",
+          "business_data_type": "Numeric"
+        },
+        {
+          "field_no": 106,
+          "category": "Dynamic Loan Information",
+          "field_name": "Type of impairment",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "type_of_impairment",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Type of impairment)"
+        },
+        {
+          "field_no": 107,
+          "category": "Dynamic Loan Information",
+          "field_name": "Specific provision",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "specific_provision",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 108,
+          "category": "Dynamic Loan Information",
+          "field_name": "General provision",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "general_provision",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 109,
+          "category": "Dynamic Loan Information",
+          "field_name": "Applicable risk weighted amount (RWA)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "applicable_risk_weighted_amount_rwa",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 110,
+          "category": "Dynamic Loan Information",
+          "field_name": "HKMA loan classification",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "hkma_loan_classification",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: HKMA loan classification)"
+        },
+        {
+          "field_no": 111,
+          "category": "Dynamic Loan Information",
+          "field_name": "Latest updated LTV",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "latest_updated_ltv",
+          "technical_data_type": "Decimal",
+          "length_format": "X,4",
+          "business_data_type": "Percentage/Ratio Please input decimal (e.g. 0.0001), it will be shown as Percentage (e.g. 0.01%)"
+        },
+        {
+          "field_no": 112,
+          "category": "Dynamic Loan Information",
+          "field_name": "Date of loan rescheduling",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "date_of_loan_rescheduling",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 113,
+          "category": "Dynamic Loan Information",
+          "field_name": "Watchlist indicator",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "watchlist_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 114,
+          "category": "Dynamic Loan Information",
+          "field_name": "Watchlist reason",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "watchlist_reason",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 115,
+          "category": "Dynamic Loan Information",
+          "field_name": "Exposure at Default (EAD)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "exposure_at_default_ead",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Numeric"
+        },
+        {
+          "field_no": 116,
+          "category": "Dynamic Loan Information",
+          "field_name": "Maturity (M)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "maturity_m",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Numeric (number of years)"
+        },
+        {
+          "field_no": 117,
+          "category": "Dynamic Loan Information",
+          "field_name": "Full legal title",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "full_legal_title",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 118,
+          "category": "Dynamic Loan Information",
+          "field_name": "Assignment of loans",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "assignment_of_loans",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 119,
+          "category": "Dynamic Loan Information",
+          "field_name": "Disclosure",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "disclosure",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 120,
+          "category": "Dynamic Loan Information",
+          "field_name": "Security over lender’s right",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "security_over_lender_s_right",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 121,
+          "category": "Dynamic Loan Information",
+          "field_name": "Encumbrance",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "encumbrance",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 122,
+          "category": "Dynamic Loan Information",
+          "field_name": "Probability of default (PD)",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "probability_of_default_pd",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Percentage/Ratio Note: Please input decimal (e.g. 0.75), it will be shown as Percentage (e.g. 75%)"
+        },
+        {
+          "field_no": 123,
+          "category": "Dynamic Loan Information",
+          "field_name": "Loss given default (LGD) estimate",
+          "table_name": "raw_dynamic_loan",
+          "column_name": "loss_given_default_lgd_estimate",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Percentage/Ratio_x000D_ Please input decimal (e.g. 0.75), it will be shown as Percentage (e.g. 75%)"
+        }
+      ]
+    },
+    "raw_interest_rate": {
+      "pk_cols": [
+        "transaction_id",
+        "interest_rate_period_starting_month",
+        "interest_rate_period_ending_month"
+      ],
+      "columns": [
+        {
+          "field_no": 124,
+          "category": "Interest Rate Information",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_interest_rate",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 125,
+          "category": "Interest Rate Information",
+          "field_name": "Reporting position date",
+          "table_name": "raw_interest_rate",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 126,
+          "category": "Interest Rate Information",
+          "field_name": "Transaction ID",
+          "table_name": "raw_interest_rate",
+          "column_name": "transaction_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 127,
+          "category": "Interest Rate Information",
+          "field_name": "Interest rate period - starting month",
+          "table_name": "raw_interest_rate",
+          "column_name": "interest_rate_period_starting_month",
+          "technical_data_type": "Year month",
+          "length_format": "YYYY-MM",
+          "business_data_type": "Year month"
+        },
+        {
+          "field_no": 128,
+          "category": "Interest Rate Information",
+          "field_name": "Interest rate period - ending month",
+          "table_name": "raw_interest_rate",
+          "column_name": "interest_rate_period_ending_month",
+          "technical_data_type": "Year month",
+          "length_format": "YYYY-MM",
+          "business_data_type": "Year month"
+        },
+        {
+          "field_no": 129,
+          "category": "Interest Rate Information",
+          "field_name": "Interest rate type",
+          "table_name": "raw_interest_rate",
+          "column_name": "interest_rate_type",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Interest rate type)"
+        },
+        {
+          "field_no": 130,
+          "category": "Interest Rate Information",
+          "field_name": "Reference rate",
+          "table_name": "raw_interest_rate",
+          "column_name": "reference_rate",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Reference rate)"
+        },
+        {
+          "field_no": 131,
+          "category": "Interest Rate Information",
+          "field_name": "Reference rate tenor",
+          "table_name": "raw_interest_rate",
+          "column_name": "reference_rate_tenor",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Non-negative numbers (maximum 3 digits) + Code list (refer to Annex: Reference rate tenor)"
+        },
+        {
+          "field_no": 132,
+          "category": "Interest Rate Information",
+          "field_name": "Interest rate/spread",
+          "table_name": "raw_interest_rate",
+          "column_name": "interest_rate_spread",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Percentage/Ratio_x000D_ Please input decimal (e.g. 0.75), it will be shown as Percentage (e.g. 75%)"
+        },
+        {
+          "field_no": 133,
+          "category": "Interest Rate Information",
+          "field_name": "Interest rate cap: reference rate",
+          "table_name": "raw_interest_rate",
+          "column_name": "interest_rate_cap_reference_rate",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Reference rate)"
+        },
+        {
+          "field_no": 134,
+          "category": "Interest Rate Information",
+          "field_name": "Interest rate cap: reference rate tenor",
+          "table_name": "raw_interest_rate",
+          "column_name": "interest_rate_cap_reference_rate_tenor",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Non-negative numbers (maximum 3 digits) + Code list (refer to Annex: Reference rate tenor)"
+        },
+        {
+          "field_no": 135,
+          "category": "Interest Rate Information",
+          "field_name": "Interest rate cap: interest rate/spread",
+          "table_name": "raw_interest_rate",
+          "column_name": "interest_rate_cap_interest_rate_spread",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Percentage/Ratio_x000D_ Please input decimal (e.g. 0.75), it will be shown as Percentage (e.g. 75%)"
+        }
+      ]
+    },
+    "raw_protection_static": {
+      "pk_cols": [
+        "collateral_id"
+      ],
+      "columns": [
+        {
+          "field_no": 136,
+          "category": "Protection Static",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_protection_static",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 137,
+          "category": "Protection Static",
+          "field_name": "Reporting position date",
+          "table_name": "raw_protection_static",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 138,
+          "category": "Protection Static",
+          "field_name": "Collateral ID",
+          "table_name": "raw_protection_static",
+          "column_name": "collateral_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 139,
+          "category": "Protection Static",
+          "field_name": "Type of collateral",
+          "table_name": "raw_protection_static",
+          "column_name": "type_of_collateral",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Type of collateral)"
+        },
+        {
+          "field_no": 140,
+          "category": "Protection Static",
+          "field_name": "Collateral location",
+          "table_name": "raw_protection_static",
+          "column_name": "collateral_location",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Codelist (Refer to Annex: Country/jurisdiction)"
+        },
+        {
+          "field_no": 141,
+          "category": "Protection Static",
+          "field_name": "Collateral address",
+          "table_name": "raw_protection_static",
+          "column_name": "collateral_address",
+          "technical_data_type": "String",
+          "length_format": "100",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 142,
+          "category": "Protection Static",
+          "field_name": "Collateral Identified as Prone to Physical Risk",
+          "table_name": "raw_protection_static",
+          "column_name": "collateral_identified_as_prone_to_physical_risk",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 143,
+          "category": "Protection Static",
+          "field_name": "Collateral coordinates",
+          "table_name": "raw_protection_static",
+          "column_name": "collateral_coordinates",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "(latitude, longitude)"
+        }
+      ]
+    },
+    "raw_protection_dynamic": {
+      "pk_cols": [
+        "collateral_id"
+      ],
+      "columns": [
+        {
+          "field_no": 144,
+          "category": "Protection Dynamic",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_protection_dynamic",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 145,
+          "category": "Protection Dynamic",
+          "field_name": "Reporting position date",
+          "table_name": "raw_protection_dynamic",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 146,
+          "category": "Protection Dynamic",
+          "field_name": "Collateral ID",
+          "table_name": "raw_protection_dynamic",
+          "column_name": "collateral_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 147,
+          "category": "Protection Dynamic",
+          "field_name": "Collateral value",
+          "table_name": "raw_protection_dynamic",
+          "column_name": "collateral_value",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 148,
+          "category": "Protection Dynamic",
+          "field_name": "Collateral valuation date",
+          "table_name": "raw_protection_dynamic",
+          "column_name": "collateral_valuation_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        }
+      ]
+    },
+    "raw_entity_corporate": {
+      "pk_cols": [
+        "customer_id"
+      ],
+      "columns": [
+        {
+          "field_no": 149,
+          "category": "Entity Information (General)",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_entity_corporate",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 150,
+          "category": "Entity Information (General)",
+          "field_name": "Reporting position date",
+          "table_name": "raw_entity_corporate",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 151,
+          "category": "Entity Information (General)",
+          "field_name": "Customer ID",
+          "table_name": "raw_entity_corporate",
+          "column_name": "customer_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 152,
+          "category": "Entity Information (General)",
+          "field_name": "Counterparty legal form",
+          "table_name": "raw_entity_corporate",
+          "column_name": "counterparty_legal_form",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Counterparty legal form)"
+        },
+        {
+          "field_no": 153,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Counterparty identifier type",
+          "table_name": "raw_entity_corporate",
+          "column_name": "counterparty_identifier_type",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Entity identifier type)"
+        },
+        {
+          "field_no": 154,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Counterparty identifier",
+          "table_name": "raw_entity_corporate",
+          "column_name": "counterparty_identifier",
+          "technical_data_type": "String",
+          "length_format": "20",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 155,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Legal Entity Identifier (LEI)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "legal_entity_identifier_lei",
+          "technical_data_type": "String",
+          "length_format": "20",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 156,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Name",
+          "table_name": "raw_entity_corporate",
+          "column_name": "name",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 157,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Off-balance sheet exposure to this counterparty",
+          "table_name": "raw_entity_corporate",
+          "column_name": "off_balance_sheet_exposure_to_this_counterparty",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 158,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Place of incorporation",
+          "table_name": "raw_entity_corporate",
+          "column_name": "place_of_incorporation",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Codelist (Refer to Annex: Country/jurisdiction)"
+        },
+        {
+          "field_no": 159,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Date of incorporation",
+          "table_name": "raw_entity_corporate",
+          "column_name": "date_of_incorporation",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 160,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Place of operation",
+          "table_name": "raw_entity_corporate",
+          "column_name": "place_of_operation",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Codelist (Refer to Annex: Country/jurisdiction)"
+        },
+        {
+          "field_no": 161,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Economic activity/Industrial sector",
+          "table_name": "raw_entity_corporate",
+          "column_name": "economic_activity_industrial_sector",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Industry)"
+        },
+        {
+          "field_no": 162,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Institutional sector",
+          "table_name": "raw_entity_corporate",
+          "column_name": "institutional_sector",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Institutional sector)"
+        },
+        {
+          "field_no": 163,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Subsector of non-bank financial institutions",
+          "table_name": "raw_entity_corporate",
+          "column_name": "subsector_of_non_bank_financial_institutions",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Subsector of NBFI)"
+        },
+        {
+          "field_no": 164,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Ultimate parent - identifier type",
+          "table_name": "raw_entity_corporate",
+          "column_name": "ultimate_parent_identifier_type",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Entity identifier type)"
+        },
+        {
+          "field_no": 165,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Ultimate parent - identifier",
+          "table_name": "raw_entity_corporate",
+          "column_name": "ultimate_parent_identifier",
+          "technical_data_type": "String",
+          "length_format": "20",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 166,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Ultimate parent - Legal Entity Identifier",
+          "table_name": "raw_entity_corporate",
+          "column_name": "ultimate_parent_legal_entity_identifier",
+          "technical_data_type": "String",
+          "length_format": "20",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 167,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Ultimate parent - Name (Mega corporates)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "ultimate_parent_name_mega_corporates",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Ultimate parent - Name (Mega corporates))"
+        },
+        {
+          "field_no": 168,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Ultimate parent - Name",
+          "table_name": "raw_entity_corporate",
+          "column_name": "ultimate_parent_name",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 169,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Intragroup indicator",
+          "table_name": "raw_entity_corporate",
+          "column_name": "intragroup_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 170,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Facility limit (HKD equivalent)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "facility_limit_hkd_equivalent",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 171,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Facility limit (Original denominated currency)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "facility_limit_original_denominated_currency",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 172,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Bank internal credit score (Counterparty)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "bank_internal_credit_score_counterparty",
+          "technical_data_type": "String",
+          "length_format": "20",
+          "business_data_type": "Textual"
+        },
+        {
+          "field_no": 173,
+          "category": "Entity Information (Corporate)",
+          "field_name": "SME indicator",
+          "table_name": "raw_entity_corporate",
+          "column_name": "sme_indicator",
+          "technical_data_type": "Enum",
+          "length_format": "1",
+          "business_data_type": "Category (Refer to Annex: Flag)"
+        },
+        {
+          "field_no": 174,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Annual turnover",
+          "table_name": "raw_entity_corporate",
+          "column_name": "annual_turnover",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 175,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Equity",
+          "table_name": "raw_entity_corporate",
+          "column_name": "equity",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 176,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Total liabilities",
+          "table_name": "raw_entity_corporate",
+          "column_name": "total_liabilities",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 177,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Earnings before interest, taxes (EBIT)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "earnings_before_interest_taxes_ebit",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 178,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Credit rating agency (Counterparty)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "credit_rating_agency_counterparty",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Credit rating agency)"
+        },
+        {
+          "field_no": 179,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Local currency credit rating (Counterparty)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "local_currency_credit_rating_counterparty",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Credit rating)"
+        },
+        {
+          "field_no": 180,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Foreign currency credit rating (Counterparty)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "foreign_currency_credit_rating_counterparty",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Credit rating)"
+        },
+        {
+          "field_no": 181,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Other on-balance sheet exposures (other than loans and debt securities held)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "other_on_balance_sheet_exposures_other_than_loan_f181",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 182,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Contingent liabilities",
+          "table_name": "raw_entity_corporate",
+          "column_name": "contingent_liabilities",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 183,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Irrevocable undrawn commitments",
+          "table_name": "raw_entity_corporate",
+          "column_name": "irrevocable_undrawn_commitments",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 184,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Foreign exchange and derivatives contracts",
+          "table_name": "raw_entity_corporate",
+          "column_name": "foreign_exchange_and_derivatives_contracts",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        },
+        {
+          "field_no": 185,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Credit rating agency (Guarantor)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "credit_rating_agency_guarantor",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (refer to annex: Credit rating agency)"
+        },
+        {
+          "field_no": 186,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Local currency credit rating (Guarantor)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "local_currency_credit_rating_guarantor",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (refer to annex: Credit rating)"
+        },
+        {
+          "field_no": 187,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Foreign currency credit rating (Guarantor)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "foreign_currency_credit_rating_guarantor",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (refer to annex: Credit rating)"
+        },
+        {
+          "field_no": 188,
+          "category": "Entity Information (Corporate)",
+          "field_name": "Bank Internal credit score (Guarantor)",
+          "table_name": "raw_entity_corporate",
+          "column_name": "bank_internal_credit_score_guarantor",
+          "technical_data_type": "String",
+          "length_format": "X",
+          "business_data_type": "Textual"
+        }
+      ]
+    },
+    "raw_counterparty_loan_linking": {
+      "pk_cols": [
+        "customer_id",
+        "transaction_id"
+      ],
+      "columns": [
+        {
+          "field_no": 189,
+          "category": "Counterparty-Loan Linking",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_counterparty_loan_linking",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 190,
+          "category": "Counterparty-Loan Linking",
+          "field_name": "Reporting position date",
+          "table_name": "raw_counterparty_loan_linking",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 191,
+          "category": "Counterparty-Loan Linking",
+          "field_name": "Customer ID",
+          "table_name": "raw_counterparty_loan_linking",
+          "column_name": "customer_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 192,
+          "category": "Counterparty-Loan Linking",
+          "field_name": "Transaction ID",
+          "table_name": "raw_counterparty_loan_linking",
+          "column_name": "transaction_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 193,
+          "category": "Counterparty-Loan Linking",
+          "field_name": "Relationship to transaction",
+          "table_name": "raw_counterparty_loan_linking",
+          "column_name": "relationship_to_transaction",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Relationship to transaction)"
+        },
+        {
+          "field_no": 194,
+          "category": "Counterparty-Loan Linking",
+          "field_name": "Relationship with loan borrower (if guarantor)",
+          "table_name": "raw_counterparty_loan_linking",
+          "column_name": "relationship_with_loan_borrower_if_guarantor",
+          "technical_data_type": "Enum",
+          "length_format": "X",
+          "business_data_type": "Category (Refer to Annex: Relationship with loan borrower (if guarantor))"
+        }
+      ]
+    },
+    "raw_loan_protection_linking": {
+      "pk_cols": [
+        "transaction_id",
+        "collateral_id"
+      ],
+      "columns": [
+        {
+          "field_no": 195,
+          "category": "Loan-Protection Linking",
+          "field_name": "Reporting bank AI code",
+          "table_name": "raw_loan_protection_linking",
+          "column_name": "reporting_bank_ai_code",
+          "technical_data_type": "String",
+          "length_format": "6",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 196,
+          "category": "Loan-Protection Linking",
+          "field_name": "Reporting position date",
+          "table_name": "raw_loan_protection_linking",
+          "column_name": "reporting_position_date",
+          "technical_data_type": "Date",
+          "length_format": "YYYY-MM-DD",
+          "business_data_type": "Date"
+        },
+        {
+          "field_no": 197,
+          "category": "Loan-Protection Linking",
+          "field_name": "Transaction ID",
+          "table_name": "raw_loan_protection_linking",
+          "column_name": "transaction_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 198,
+          "category": "Loan-Protection Linking",
+          "field_name": "Collateral ID",
+          "table_name": "raw_loan_protection_linking",
+          "column_name": "collateral_id",
+          "technical_data_type": "String",
+          "length_format": "50",
+          "business_data_type": "Unique identifier"
+        },
+        {
+          "field_no": 199,
+          "category": "Loan-Protection Linking",
+          "field_name": "Collateral allocated value",
+          "table_name": "raw_loan_protection_linking",
+          "column_name": "collateral_allocated_value",
+          "technical_data_type": "Decimal",
+          "length_format": "X,2",
+          "business_data_type": "Monetary numbers"
+        }
+      ]
+    }
+  },
+  "rule_count": 532
+}
